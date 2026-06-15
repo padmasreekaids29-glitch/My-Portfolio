@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Padmasree | B.Tech AI & DS Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<link href="script.js">
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<nav>
+  <div class="nav-logo">PS</div>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#certificates">Certificates</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.8rem;">
+    <button class="theme-toggle" id="themeToggle" title="Toggle theme" aria-label="Toggle theme">
+      <i class="fas fa-moon" id="themeIcon"></i>
+    </button>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home" onclick="closeMobile()">Home</a>
+  <a href="#about" onclick="closeMobile()">About</a>
+  <a href="#skills" onclick="closeMobile()">Skills</a>
+  <a href="#projects" onclick="closeMobile()">Projects</a>
+  <a href="#certificates" onclick="closeMobile()">Certificates</a>
+  <a href="#contact" onclick="closeMobile()">Contact</a>
+</div>
+
+<!-- ── HERO ── -->
+<section id="home">
+  <div class="hero-bg-strip"></div>
+  <div class="hero-bg-strip-r"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <span>Hi there!</span> <span>👋</span>
+    </div>
+    <h1 class="hero-name">I'm<br><span>Padmasree</span></h1>
+    <div class="hero-tags">
+      <span class="hero-tag filled">B.Tech / AI &amp; DS</span>
+      <span class="hero-tag">Ready to Handle Your New Project</span>
+    </div>
+    <p class="hero-bio">
+      Passionate AI & Data Science student skilled in building intelligent systems, fronted web applications, and data-driven solutions. Based in Chennai, ready to turn your ideas into reality with clean code and smart design.
+    </p>
+    <div class="hero-actions">
+      <a href="#projects" class="btn-primary"><i class="fas fa-eye"></i> View My Work</a>
+      <a href="#contact" class="btn-outline"><i class="fas fa-paper-plane"></i> Get In Touch</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-orbit">
+      <div class="orbit-ring"><div class="orbit-dot"></div></div>
+      
+<div class="hero-photo-wrap">
+    <img src="Padmasree.png" alt="Padmasree" class="hero-photo">
+</div>
+
+
+      <div class="hero-badge hero-badge-tl">
+        <i class="fas fa-brain"></i> AI & DS Student
+      </div>
+      <div class="hero-badge hero-badge-br">
+        <i class="fas fa-code"></i> web development
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── ABOUT ── -->
+<section id="about">
+  <div class="fade-in">
+    <div class="section-label">Who I Am</div>
+    <h2 class="section-title">About Me</h2>
+    <div class="about-grid">
+      <div>
+        <div class="about-bio">
+          <p>I'm <strong>Padmasree</strong>, a passionate B.Tech student specialising in Artificial Intelligence and Data Science. My journey in tech started with curiosity about how machines learn — and it quickly grew into a love for building things that solve real problems.</p>
+          <p>I enjoy working at the intersection of data, design, and development. Whether it's crafting machine learning pipelines, building responsive web apps, or designing intuitive user interfaces — I bring creativity and precision to every project.</p>
+          <p>I'm actively looking for opportunities where I can contribute, learn, and continue to grow as an engineer and problem solver.</p>
+        </div>
+      </div>
+      <div class="about-info">
+        <div class="info-row">
+          <div class="info-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div class="info-content">
+            <small>Education</small>
+            <strong>B.Tech in Artificial Intelligence & Data Science</strong>
+          </div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div class="info-content">
+            <small>Location</small>
+            <strong>Chennai, Tamil Nadu, India</strong>
+          </div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon"><i class="fas fa-language"></i></div>
+          <div class="info-content">
+            <small>Languages</small>
+            <strong>Tamil, English</strong>
+          </div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon"><i class="fas fa-heart"></i></div>
+          <div class="info-content">
+            <small>Interests</small>
+            <strong>Machine Learning · UI/UX · Data Visualization · Open Source</strong>
+          </div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon"><i class="fas fa-trophy"></i></div>
+          <div class="info-content">
+            <small>Status</small>
+            <strong>Open to Internships & Projects 🚀</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+    <div class="container">
+        <h2>My Skills</h2>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <h3>OOPs Using Java</h3>
+                <p>Object-Oriented Programming concepts such as Classes, Objects, Inheritance, Polymorphism, Encapsulation, and Abstraction.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Python</h3>
+                <p>Python programming, problem-solving, data handling, and application development.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>UI/UX Design</h3>
+                <p>Creating user-friendly interfaces, wireframes, prototypes, and responsive designs.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <p>Building structured and semantic web pages.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>CSS</h3>
+                <p>Designing responsive and attractive layouts with modern styling techniques.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>JavaScript</h3>
+                <p>Adding interactivity, animations, and dynamic functionality to websites.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Frontend Web Development</h3>
+                <p>Developing responsive websites using HTML, CSS, and JavaScript.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ── PROJECTS ── -->
+<section id="projects">
+  <div class="fade-in">
+    <div class="section-label">What I've Built</div>
+    <h2 class="section-title">Projects</h2>
+    <p class="section-subtitle">A selection of projects that demonstrate my skills across AI, web development, and software engineering.</p>
+    <div class="projects-grid">
+
+      <!-- OOP with Java -->
+      <div class="project-card fade-in">
+        <div class="project-thumb g1">
+          <i class="fab fa-java project-thumb-icon" style="color:#f89820;opacity:0.5;font-size:5rem;"></i>
+        </div>
+        <div class="project-body">
+          <div class="project-name">OOP Concepts — Java</div>
+          <p class="project-desc">A comprehensive Java project demonstrating core Object-Oriented Programming principles including Inheritance, Polymorphism, Encapsulation, and Abstraction with real-world use cases and design patterns.</p>
+          <div class="project-tags">
+            <span class="project-tag">Java</span>
+            <span class="project-tag">OOP</span>
+            <span class="project-tag">Design Patterns</span>
+          </div>
+        </div>
+        <div class="project-footer">
+          <a href="https://github.com/padmasreekaids29-glitch" class="project-btn"><i class="fab fa-github"></i> Code</a>
+          <a href="https://github.com/padmasreekaids29-glitch" class="project-btn outline"><i class="fas fa-external-link-alt"></i> Demo</a>
+        </div>
+      </div>
+
+      <!-- Python Projects -->
+      <div class="project-card fade-in">
+        <div class="project-thumb g2">
+          <i class="fab fa-python project-thumb-icon" style="color:#4584b6;opacity:0.5;font-size:5rem;"></i>
+        </div>
+        <div class="project-body">
+          <div class="project-name">Python Projects Collection</div>
+          <p class="project-desc">A collection of Python scripts and mini-projects covering data analysis, automation, algorithms, and machine learning fundamentals with clean, well-documented code.</p>
+          <div class="project-tags">
+            <span class="project-tag">Python</span>
+            <span class="project-tag">Pandas</span>
+            <span class="project-tag">NumPy</span>
+            <span class="project-tag">ML</span>
+          </div>
+        </div>
+        <div class="project-footer">
+          <a href="https://github.com/padmasreekaids29-glitch" class="project-btn"><i class="fab fa-github"></i> Code</a>
+          <a href="https://github.com/padmasreekaids29-glitch" class="project-btn outline"><i class="fas fa-external-link-alt"></i> Demo</a>
+        </div>
+      </div>
+
+      <!-- Restaurant Website -->
+      <div class="project-card fade-in">
+    <div class="project-thumb">
+        <img src="Resturant.png"
+             alt="Restaurant Website"
+             class="project-image">
+    </div>
+
+    <div class="project-body">
+        <div class="project-name">Restaurant Website</div>
+
+        <p class="project-desc">
+            A responsive restaurant website featuring menu pages,
+            booking forms, image galleries, and modern UI design
+            developed using HTML, CSS and JavaScript.
+        </p>
+
+        <div class="project-tags">
+            <span class="project-tag">HTML</span>
+            <span class="project-tag">CSS</span>
+            <span class="project-tag">JavaScript</span>
+            <span class="project-tag">Responsive</span>
+        </div>
+    </div>
+
+    <div class="project-footer">
+        <a href="https://github.com/padmasreekaids29-glitch/web-project-Restaurant"
+           target="_blank"
+           class="project-btn">
+           <i class="fab fa-github"></i> GitHub
+        </a>
+
+        <a href="https://github.com/padmasreekaids29-glitch"
+           target="_blank"
+           class="project-btn outline">
+           <i class="fas fa-external-link-alt"></i> Live
+        </a>
+    </div>
+</div>
+
+      <!-- Typewriting Speed -->
+      
+      <div class="project-card fade-in">
+    <div class="project-thumb">
+        <img src="typewritting speed.png"
+             alt="Typewriting Website"
+             class="project-image">
+    </div>
+
+    <div class="project-body">
+        <div class="project-name">Typewriting Website</div>
+
+        <p class="project-desc">
+            A responsive Typewritting-speed-website 
+        </p>
+
+        <div class="project-tags">
+            <span class="project-tag">HTML</span>
+            <span class="project-tag">CSS</span>
+            <span class="project-tag">JavaScript</span>
+            <span class="project-tag">Responsive</span>
+        </div>
+    </div>
+
+    <div class="project-footer">
+        <a href="https://github.com/padmasreekaids29-glitch/Typewritting-speed-website"
+           target="_blank"
+           class="project-btn">
+           <i class="fab fa-github"></i> GitHub
+        </a>
+
+        <a href="https://github.com/padmasreekaids29-glitch"
+           target="_blank"
+           class="project-btn outline">
+           <i class="fas fa-external-link-alt"></i> Live
+        </a>
+    </div>
+</div>
+
+      <!-- College GIT Website -->
+     <div class="project-card fade-in">
+    <div class="project-thumb">
+        <img src="GIT College.png"
+             alt="GIT COLLEGE Website"
+             class="project-image">
+    </div>
+
+    <div class="project-body">
+        <div class="project-name">GIT College  Website</div>
+
+        <p class="project-desc">
+            
+        </p>
+
+        <div class="project-tags">
+            <span class="project-tag">HTML</span>
+            <span class="project-tag">CSS</span>
+            <span class="project-tag">JavaScript</span>
+            <span class="project-tag">Responsive</span>
+        </div>
+    </div>
+
+    <div class="project-footer">
+        <a href="https://github.com/padmasreekaids29-glitch/College-Management-System"
+           target="_blank"
+           class="project-btn">
+           <i class="fab fa-github"></i> GitHub
+        </a>
+
+        <a href="https://github.com/padmasreekaids29-glitch"
+           target="_blank"
+           class="project-btn outline">
+           <i class="fas fa-external-link-alt"></i> Live
+        </a>
+    </div>
+</div>
+
+      <!-- Green Life Industry -->
+      <div class="project-card fade-in">
+    <div class="project-thumb">
+        <img src="Green life.png"
+             alt="Green life Industry Website"
+             class="project-image">
+    </div>
+
+    <div class="project-body">
+        <div class="project-name">Green life Industry Website</div>
+
+        <p class="project-desc">
+            
+        </p>
+
+        <div class="project-tags">
+            <span class="project-tag">HTML</span>
+            <span class="project-tag">CSS</span>
+            <span class="project-tag">JavaScript</span>
+            <span class="project-tag">Responsive</span>
+        </div>
+    </div>
+
+    <div class="project-footer">
+        <a href="https://github.com/padmasreekaids29-glitch/GREEN-LIFE-1"
+           target="_blank"
+           class="project-btn">
+           <i class="fab fa-github"></i> GitHub
+        </a>
+
+        <a href="https://github.com/padmasreekaids29-glitch"
+           target="_blank"
+           class="project-btn outline">
+           <i class="fas fa-external-link-alt"></i> Live
+        </a>
+    </div>
+</div>
+
+
+
+ <!-- My Portfolio Website -->
+      <div class="project-card fade-in">
+    <div class="project-thumb">
+        <img src="Portfolio.png"
+             alt="Portfolio Website"
+             class="project-image">
+    </div>
+
+    <div class="project-body">
+        <div class="project-name">Portfolio Website</div>
+
+        <p class="project-desc">
+            A responsive restaurant website featuring menu pages,
+            booking forms, image galleries, and modern UI design
+            developed using HTML, CSS and JavaScript.
+        </p>
+
+        <div class="project-tags">
+            <span class="project-tag">HTML</span>
+            <span class="project-tag">CSS</span>
+            <span class="project-tag">JavaScript</span>
+            <span class="project-tag">Responsive</span>
+        </div>
+    </div>
+
+    <div class="project-footer">
+        <a href="https://github.com/padmasreekaids29-glitch/GREEN-LIFE-1"
+           target="_blank"
+           class="project-btn">
+           <i class="fab fa-github"></i> GitHub
+        </a>
+
+        <a href="https://github.com/padmasreekaids29-glitch"
+           target="_blank"
+           class="project-btn outline">
+           <i class="fas fa-external-link-alt"></i> Live
+        </a>
+    </div>
+</section>
+
+
+</div>
+
+
+
+
+<!--/certificates/-->
+
+<section id="Certificate">
+  <div class="fade-in">
+    <div class="section-label">What I've Built</div>
+    <h2 class="section-title">Certificate</h2>
+    <p class="section-subtitle">A selection of Certificate that demonstrate my skills across AI, web development, and software engineering.</p>
+    <div class="projects-grid">
+</div>
+
+
+<div class="cert-grid">
+
+    <div class="cert-card">
+        <img src="claude with Amazon Bedrock.png" alt="Certificate 1" class="cert-image">
+
+        <div class="cert-info">
+            <small>Anthropic</small>
+            <h4>Claude with Amazon Bedrock</h4>
+            <p>Certificate of Completion</p>
+            <span class="cert-badge">ONLINE</span>
+        </div>
+    </div>
+
+    <div class="cert-card">
+        <img src="AI Fluency for nanprofitis.png" alt="Certificate 2" class="cert-image">
+
+        <div class="cert-info">
+            <small>Anthropic</small>
+            <h4>AI Fluency for Nonprofits</h4>
+            <p>Certificate of Completion</p>
+            <span class="cert-badge">ONLINE</span>
+        </div>
+    </div>
+
+</div>
+
+
+
+
+
+<div class="cert-grid">
+
+    <div class="cert-card">
+        <img src="Scaler java course.png" alt="Certificate 1" class="cert-image">
+
+        <div class="cert-info">
+            <small>Scaler</small>
+            <h4>Scaler java course</h4>
+            <p>Certificate of Completion</p>
+            <span class="cert-badge">ONLINE</span>
+        </div>
+    </div>
+
+    <div class="cert-card">
+        <img src="Scaler javascript.png" alt="Certificate 2" class="cert-image">
+
+        <div class="cert-info">
+            <small>Scaler</small>
+            <h4>Scaler javascript</h4>
+            <p>Certificate of Completion</p>
+            <span class="cert-badge">ONLINE</span>
+        </div>
+    </div>
+
+</div>
+
+
+<div class="cert-grid">
+
+    <div class="cert-card">
+        <img src="UIUX.png" alt="Certificate 1" class="cert-image">
+
+        <div class="cert-info">
+            <small>future learn</small>
+            <h4>UI/UX DESIGN</h4>
+            <p>Certificate of Completion</p>
+            <span class="cert-badge">ONLINE</span>
+        </div>
+    </div>
+
+    <div class="cert-card">
+        <img src="Infosys                   basics of python.png" alt="Certificate 2" class="cert-image">
+
+        <div class="cert-info">
+            <small>Infosys</small>
+            <h4>Basics of Python</h4>
+            <p>Certificate of Completion</p>
+            <span class="cert-badge">ONLINE</span>
+        </div>
+    </div>
+
+</div>
+
+
+<div class="cert-grid">
+
+    <div class="cert-card">
+        <img src="Microsoft  Power Apps.png" alt="Certificate 1" class="cert-image">
+
+        <div class="cert-info">
+            <small>Microsoft</small>
+            <h4>Power Apps </h4>
+            <p>Certificate of Completion</p>
+            <span class="cert-badge">ONLINE</span>
+        </div>
+    </div>
+
+    <div class="cert-card">
+        <img src="Introduction to CLaude COWORK.png" alt="Certificate 2" class="cert-image">
+
+        <div class="cert-info">
+            <small>Anthropic</small>
+            <h4>Introudution to claude cowork</h4>
+            <p>Certificate of Completion</p>
+            <span class="cert-badge">ONLINE</span>
+        </div>
+    </div>
+
+</div>
+
+
+<div class="cert-grid">
+
+    <div class="cert-card">
+        <img src="hp foundation.png" alt="Certificate 1" class="cert-image">
+
+        <div class="cert-info">
+            <small>hp</small>
+            <h4>hp foundation </h4>
+            <p>Certificate of Completion</p>
+            <span class="cert-badge">ONLINE</span>
+        </div>
+    </div>
+
+    <div class="cert-card">
+        <img src="LEAP.png" alt="Certificate 2" class="cert-image">
+
+        <div class="cert-info">
+            <small>LEAP</small>
+            <h4>Participation</h4>
+            <p>Certificate of Completion</p>
+            <span class="cert-badge">ONLINE</span>
+        </div>
+    </div>
+
+</div>
+
+
+
+
+
+<!-- ── CONTACT ── -->
+<section id="contact">
+  <div class="fade-in">
+    <div class="section-label">Get In Touch</div>
+    <h2 class="section-title">Contact Me</h2>
+    <p class="section-subtitle">I'm open to internships, freelance projects, and collaborations. Let's build something great together!</p>
+
+    <div class="contact-grid">
+      <div>
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+            <div class="contact-item-text">
+              <small>Email</small>
+              <p>padmasree@email.com</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-phone"></i></div>
+            <div class="contact-item-text">
+              <small>Phone</small>
+              <p>+91 8220351260</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="contact-item-text">
+              <small>Location</small>
+              <p>Chennai, Tamil Nadu, India</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact-social" style="margin-top:1.5rem;">
+          <a href="https://github.com/padmasreekaids29-glitch" class="social-btn" title="github"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/padmasree-k-4bb284386/" class="social-btn" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="social-btn" title="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-btn" title="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fname">First Name</label>
+            <input type="text" id="fname" placeholder="Padma">
+            <span class="form-error" id="err-fname">Please enter your first name.</span>
+          </div>
+          <div class="form-group">
+            <label for="lname">Last Name</label>
+            <input type="text" id="lname" placeholder="Sree">
+            <span class="form-error" id="err-lname">Please enter your last name.</span>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="you@example.com">
+          <span class="form-error" id="err-email">Please enter a valid email address.</span>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" placeholder="Internship Opportunity / Project Collaboration">
+          <span class="form-error" id="err-subject">Please enter a subject.</span>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" placeholder="Tell me about your project or opportunity..."></textarea>
+          <span class="form-error" id="err-message">Please write a message.</span>
+        </div>
+        <div class="form-success" id="formSuccess">
+          <i class="fas fa-check-circle"></i> Message sent successfully! I'll get back to you soon. 🎉
+        </div>
+        <button type="submit" class="btn-primary" style="align-self:flex-start;">
+          <i class="fas fa-paper-plane"></i> Send Message
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <p>© 2024 <span>Padmasree</span>. Crafted with <span>♥</span> and lots of coffee.</p>
+  <p style="font-size:0.75rem;color:var(--text3);">B.Tech AI &amp; DS · Chennai, India</p>
+</footer>
+
+<!-- Back to top -->
+<button class="back-top" id="backTop" title="Back to top">
+  <i class="fas fa-arrow-up"></i>
+</button>
+
+<script>
+// ── THEME TOGGLE ──
+const html = document.documentElement;
+const themeIcon = document.getElementById('themeIcon');
+const themeToggle = document.getElementById('themeToggle');
+
+function applyTheme(theme) {
+  html.setAttribute('data-theme', theme);
+  themeIcon.className = theme === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
+  localStorage.setItem('ps-theme', theme);
+}
+
+// Load saved theme
+const saved = localStorage.getItem('ps-theme') || 'dark';
+applyTheme(saved);
+
+themeToggle.addEventListener('click', () => {
+  const cur = html.getAttribute('data-theme');
+  applyTheme(cur === 'dark' ? 'light' : 'dark');
+});
+
+// ── MOBILE MENU ──
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobileMenu');
+
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('open');
+  mobileMenu.classList.toggle('open');
+});
+
+function closeMobile() {
+  hamburger.classList.remove('open');
+  mobileMenu.classList.remove('open');
+}
+
+// ── SCROLL ANIMATIONS ──
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+// ── SKILL BARS ──
+const barObserver = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.querySelectorAll('.skill-fill').forEach(bar => {
+        bar.style.width = bar.dataset.w + '%';
+      });
+    }
+  });
+}, { threshold: 0.2 });
+
+document.querySelectorAll('#skills').forEach(s => barObserver.observe(s));
+
+// ── BACK TO TOP ──
+const backTop = document.getElementById('backTop');
+window.addEventListener('scroll', () => {
+  backTop.classList.toggle('visible', window.scrollY > 400);
+});
+backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+// ── CERTIFICATE TABS ──
+function switchTab(tab) {
+  document.querySelectorAll('.cert-tab').forEach((t, i) => {
+    const tabs = ['all', 'online', 'offline'];
+    t.classList.toggle('active', tabs[i] === tab);
+  });
+  document.querySelectorAll('.cert-panel').forEach(p => {
+    p.classList.toggle('active', p.id === 'tab-' + tab);
+  });
+}
+
+// ── FORM VALIDATION ──
+const form = document.getElementById('contactForm');
+
+function setError(id, errId, condition) {
+  const input = document.getElementById(id);
+  const err = document.getElementById(errId);
+  if (condition) {
+    input.classList.add('error');
+    err.classList.add('show');
+    return false;
+  } else {
+    input.classList.remove('error');
+    err.classList.remove('show');
+    return true;
+  }
+}
+
+form.addEventListener('submit', (e) => {
+  e.preventDefault();
+  const fname = document.getElementById('fname').value.trim();
+  const lname = document.getElementById('lname').value.trim();
+  const email = document.getElementById('email').value.trim();
+  const subject = document.getElementById('subject').value.trim();
+  const message = document.getElementById('message').value.trim();
+
+  const v1 = setError('fname', 'err-fname', !fname);
+  const v2 = setError('lname', 'err-lname', !lname);
+  const v3 = setError('email', 'err-email', !email || !email.includes('@') || !email.includes('.'));
+  const v4 = setError('subject', 'err-subject', !subject);
+  const v5 = setError('message', 'err-message', !message);
+
+  if (v1 && v2 && v3 && v4 && v5) {
+    const success = document.getElementById('formSuccess');
+    success.classList.add('show');
+    form.reset();
+    setTimeout(() => success.classList.remove('show'), 5000);
+  }
+});
+
+// Active nav highlight
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.nav-links a');
+
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(s => {
+    if (window.scrollY >= s.offsetTop - 100) current = s.id;
+  });
+  navLinks.forEach(a => {
+    a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+  });
+});
+</script>
+</body>
+</html>
